@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 24.66h | 5 |
+| Week 1 | Tier 2 | 24.96h | 5 |
 
 ## Contents
 
@@ -18,7 +18,7 @@
 2. [2026-10-09: Having a full day to work on this project before the end of the week I got to work turning my design rules into a product! This starts of course with finding parts to match my goals. First a suitable](#2026-10-09-having-a-full-day-to-work-on-this-project-before-)
 3. [2026-10-10: Work session](#2026-10-10-work-session)
 4. [2026-10-11: Well the board was done just needed a few final tweaks to make it more useable as a dev board ( with the limited space I have I still need to see what pin is what on the back of the board](#2026-10-11-well-the-board-was-done-just-needed-a-few-final-t)
-5. [2026-12-07: Work session](#2026-12-07-work-session)
+5. [2026-12-07: Finally got all the parts and my pcbs delivered so with the help of a local team that have a fancy oven for baking these pcbs I got all 5 assembled. I made a variant with and without the crystal to se](#2026-12-07-finally-got-all-the-parts-and-my-pcbs-delivered-s)
 
 ## Design
 
@@ -106,8 +106,10 @@ Finally I took the finalized files, datasheets and BOM and organized them into m
 
 ## Build
 
-### 2026-12-07: Work session
+### 2026-12-07: Finally got all the parts and my pcbs delivered so with the help of a local team that have a fancy oven for baking these pcbs I got all 5 assembled. I made a variant with and without the crystal to se
 
-**2.23h**
+**2.53h**
+
+Finally got all the parts and my pcbs delivered so with the help of a local team that have a fancy oven for baking these pcbs I got all 5 assembled. I made a variant with and without the crystal to see how well the microcontroller runs on its internal clock but that testing will come in the coming days. The stencil took quite a while and even as a team the amount of attempts are not done justice by the lapse. After baking I did a quick clean up and preliminary testing .
 
 [Timelapse](https://lookout.hackclub.com/api/media/e0fb9f7c-c914-4b6e-9ffd-912f7c00f712/video.mp4)
